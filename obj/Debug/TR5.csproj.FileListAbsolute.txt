@@ -1,0 +1,8 @@
+F:\TRABAJO5\TR5\TR5\bin\Debug\TR5.exe.config
+F:\TRABAJO5\TR5\TR5\bin\Debug\TR5.exe
+F:\TRABAJO5\TR5\TR5\bin\Debug\TR5.pdb
+F:\TRABAJO5\TR5\TR5\obj\Debug\TR5.csproj.AssemblyReference.cache
+F:\TRABAJO5\TR5\TR5\obj\Debug\TR5.csproj.CoreCompileInputs.cache
+F:\TRABAJO5\TR5\TR5\obj\Debug\TR5.exe
+F:\TRABAJO5\TR5\TR5\obj\Debug\TR5.pdb
+F:\TRABAJO5\TR5\TR5\obj\Debug\TR5.exe.config
